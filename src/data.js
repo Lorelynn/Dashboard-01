@@ -1,5 +1,3 @@
-// src/data.js
-
 export const initialData = [
     {
         id: "trx-987abc-1",

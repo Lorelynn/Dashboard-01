@@ -28,7 +28,7 @@ export function FinanceProvider({children}) {
         }
     });
 
-    const addTransaction = (newTx) => {s
+    const addTransaction = (newTx) => {
         setTransactions([newTx, ...transactions]);
     };
 
@@ -54,6 +54,5 @@ export function FinanceProvider({children}) {
    )
 }
 
-//custom hook
 export const useFinance = () => useContext(FinanceContext);
 

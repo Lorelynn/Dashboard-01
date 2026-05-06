@@ -1,0 +1,11 @@
+intinya biar bs reuseable, 
+misal kan kalo buat button pasti selalu onclick
+nah jadi buat componentnya biar nanti tinggal 
+panggil tanpa perlu manggil onclick lagi di 
+beberapa jsx
+
+
+terus kenapa addnya ga aku pisah tp delete aku pisah
+saoalnya kalo delete tuh aku cuma butuh 1 unique id buat apus
+sedangkan add beberapa const yang aku perlu
+kayak title, type dll nah makanya lebih baik dia di satu jsx aja
